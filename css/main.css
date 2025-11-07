@@ -1,0 +1,108 @@
+.slides h3 {
+    font-size: min(3vw, 42px);
+}
+
+.slides h5 {
+    font-size: min(1.6vw, 22px);
+}
+.section-popular h2{
+    font-size: min(4vw, 55px)
+}
+.card-content span{
+    font-size: min(2vw, 25px)
+}
+.card-content h6{
+    
+}
+.right-align {
+    margin-top: 150px;
+}
+
+.section-follow .fa-3x {
+    margin: 5px 10px;
+}
+
+.card-title {
+    font-weight: 500 !important;
+}
+
+.gallery-padding {
+    padding-bottom: 1vw !important;
+}
+
+.video-container {
+    margin-bottom: 1vw !important;
+}
+
+.radios {
+    border-radius: 1vw !important
+}
+
+.radios-up {
+    border-radius: 1vw 1vw 0 0 !important
+}
+
+.radios-down {
+    border-radius: 0 0 1vw 1vw !important
+}
+
+@media (max-width: 1000px) {
+    .slider {
+        position: static;
+        height: 400px !important;
+    }
+
+    .slides img {
+        height: 500px !important;
+    }
+    .section-popular h2{
+        font-size: min(5.5vw, 75px)
+    }
+    .section-icons h2{
+        font-size: min(5.5vw, 75px)
+    }
+}
+
+@media (max-width: 600px) {
+    .slider {
+        position: static;
+        height: 200px !important;
+    }
+
+    .slides img {
+        height: 300px !important;
+    }
+
+    .slides h3 {
+        font-size: min(3.5vw, 46px);
+    }
+
+    .slides h5 {
+        font-size: min(2vw, 33px);
+    }
+
+    .center-align h3 {
+        margin-bottom: 120px;
+    }
+
+    .left-align {
+        margin-left: -40px;
+    }
+    .right-align{
+        margin-top: 0;
+    }
+    .section-popular h2{
+        margin-top: 50px;
+        font-size: min(6vw, 75px);
+    }
+    
+    .section-popular .col {
+        margin-top: 0 !important;
+    }
+    .section-icons .col{
+        margin-top: 0 !important;
+    }
+    .section-icons h2{
+        font-size: min(6vw, 75px);
+    }
+}
